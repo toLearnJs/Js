@@ -2,6 +2,9 @@ body {
     border: None;
     outline: None;
 }
-btn {
-    border: 5px;
+.btn {
+    border: 5px solid transparent;
+    color: red;
+    background-color: gold;
+    border-radius: 10px;
 }
