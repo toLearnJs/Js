@@ -1,5 +1,8 @@
 body {
 }
+div {
+}
+
 h1 {
     font-size: 25px;
     text-align: center;
@@ -12,8 +15,17 @@ img {
 }
 
 .btn {
-    border: 5px solid transparent;
-    color: red;
-    background-color: gold;
-    border-radius: 10px;
+  display: inline-block;   /* Чтобы корректно работали отступы padding у ссылки <a> */
+  padding: 10px 20px;      /* Внутренние отступы, чтобы текст не прилипал к краям */
+  text-decoration: none;   /* Убирает стандартное подчеркивание у ссылки */
+  font-weight: bold;
+  border: 5px solid transparent;
+  color: red;
+  background-color: gold;
+  border-radius: 10px;
+  cursor: pointer;         /* Меняет курсор на «руку» при наведении */
+}
+
+.btn:hover {
+  background-color: orange; /* Небольшой отклик при наведении мыши */
 }
