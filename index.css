@@ -2,6 +2,12 @@ body {
     border: None;
     outline: None;
 }
+h1 {
+    font-size: 25px;
+    text-align: center;
+    color: green;
+}
+
 .btn {
     border: 5px solid transparent;
     color: red;
