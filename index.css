@@ -5,6 +5,11 @@ h1 {
     text-align: center;
     color: green;
 }
+imagine {
+    border-radius: 20px;
+    width: 50px;
+    height: auto;
+}
 
 .btn {
     border: 5px solid transparent;
