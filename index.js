@@ -1,3 +1,3 @@
-document.getElementById("result").textContent="Tologon"
+document.getElementById("result").textContent="Tologon";
 
 
