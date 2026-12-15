@@ -5,8 +5,7 @@ const button = document.getElementById("changeBtn");
 button.addEventListener("click", function() {
   count++;
   if (count===10) {
-    resultElement.textContent="Win!"+count+".";
-    count=0}
+    resultElement.textContent="Win!"+count+"."}
   else {
     resultElement.textContent=count}
 });
