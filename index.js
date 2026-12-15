@@ -1,10 +1,12 @@
 const resultElement = document.getElementById("result");
 resultElement.textContent="Эсептоону баштадык";
 let count = 0;
+const targetInput = document.getElementById("targetInput");
+
 const button = document.getElementById("changeBtn");
 button.addEventListener("click", function() {
   count++;
-  if (count===5) {
+  if (count===Number(targetInput.value) {
     resultElement.style.color="green";
     resultElement.textContent="Жениш!"+count+"."}
   
