@@ -1,3 +1,4 @@
-document.getElementById("result").textContent="Tologon";
+const resultElement = document.getElementById("result");
+reultElement.textContent="Hello!";
 
 
