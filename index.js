@@ -12,7 +12,7 @@ button.addEventListener("click", function() {
     resultElement.textContent=count}
 });
 const rButton = document.getElementById("resetBtn");
-rbutton.addEventListener("click", function() {
+rButton.addEventListener("click", function() {
   count = 0;
   resultElement.textContent="Эсептоону кайра баштадык";
   resultElement.style.color="red";
