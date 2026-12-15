@@ -15,3 +15,4 @@ rbutton.addEventListener("click", function() {
   count = 0;
   resultElement.textContent="Hello!"+ 0 + ".";
   resultElement.style.color="black";
+});
