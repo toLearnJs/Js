@@ -1,18 +1,19 @@
 const resultElement = document.getElementById("result");
-resultElement.textContent="Hello!";
+resultElement.textContent="Эсептоону баштадык";
 let count = 0;
 const button = document.getElementById("changeBtn");
 button.addEventListener("click", function() {
   count++;
-  if (count===10) {
+  if (count===33) {
     resultElement.style.color="green";
-    resultElement.textContent="Win!"+count+"."}
+    resultElement.textContent="Жениш!"+count+"."}
+  
   else {
     resultElement.textContent=count}
 });
 const rButton = document.getElementById("resetBtn");
 rbutton.addEventListener("click", function() {
   count = 0;
-  resultElement.textContent="Hello!"+ 0 + ".";
-  resultElement.style.color="black";
+  resultElement.textContent=0;
+  resultElement.style.color="red";
 });
