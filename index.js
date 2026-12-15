@@ -4,7 +4,7 @@ let count = 0;
 const button = document.getElementById("changeBtn");
 button.addEventListener("click", function() {
   count++;
-  if (count===33) {
+  if (count===5) {
     resultElement.style.color="green";
     resultElement.textContent="Жениш!"+count+"."}
   
@@ -14,6 +14,6 @@ button.addEventListener("click", function() {
 const rButton = document.getElementById("resetBtn");
 rbutton.addEventListener("click", function() {
   count = 0;
-  resultElement.textContent=0;
+  resultElement.textContent="Эсептоону кайра баштадык";
   resultElement.style.color="red";
 });
