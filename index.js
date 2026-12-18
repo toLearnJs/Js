@@ -9,12 +9,17 @@ const targetInput = document.getElementById("targetInput");
 const button = document.getElementById("changeBtn");
 
 button.addEventListener("click", function() {
-    count++;
+    
     resultElement.style.color = "black";
-    if (count === Number(targetInput.value)) {
+    if (targetInput.value==="") {
+        resultElemeny.textContent = "Адегенде максаттуу санды жазыңыз";
+    }
+    count++;
+    else if (count === Number(targetInput.value)) {
         resultElement.style.color = "green";
         resultElement.textContent = "Жеңиш! " + count + ".";
-    } else {
+    }
+    else {
         resultElement.textContent = count;
     }
 });
