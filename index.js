@@ -10,7 +10,7 @@ const button = document.getElementById("changeBtn");
 
 button.addEventListener("click", function() {
     count++;
-
+    resultElement.style.color = "black";
     if (count === Number(targetInput.value)) {
         resultElement.style.color = "green";
         resultElement.textContent = "Жеңиш! " + count + ".";
