@@ -12,19 +12,18 @@ button.addEventListener("click", function() {
     
     resultElement.style.color = "black";
     if (targetInput.value === "") {
-        resultElement.textContent = "Адегенде максаттуу санды жазыңыз";;
+        resultElement.textContent = "Адегенде максаттуу санды жазыңыз";
         return;
     }
-    else 
-        count++;
     
-        else if (count === Number(targetInput.value)) {
+    else if (count === Number(targetInput.value)) {
             resultElement.style.color = "green";
             resultElement.textContent = "Жеңиш! " + count + ".";
             button.disabled = true;
         }
-        else {
-            button.disabled = false
+    else {
+            button.disabled = false;
+            count++;
             resultElement.textContent = count;
         }
     }
