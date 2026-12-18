@@ -3,7 +3,7 @@ const resultElement = document.getElementById("result");
 resultElement.textContent = "Эсептөөнү баштадык";
 
 let count = 0;
-button.disabled = true;
+button.disabled = false;
 const targetInput = document.getElementById("targetInput");
 
 const button = document.getElementById("changeBtn");
