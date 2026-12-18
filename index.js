@@ -15,14 +15,15 @@ button.addEventListener("click", function() {
         resultElement.textContent = "Адегенде максаттуу санды жазыңыз";;
         return;
     }
-    
-    else if (count === Number(targetInput.value)) {
-        resultElement.style.color = "green";
-        resultElement.textContent = "Жеңиш! " + count + ".";
-    }
     else {
         count++;
-        resultElement.textContent = count;
+        if (count === Number(targetInput.value)) {
+            resultElement.style.color = "green";
+            resultElement.textContent = "Жеңиш! " + count + ".";
+        }
+        else {
+            resultElement.textContent = count;
+        }
     }
 });
 
