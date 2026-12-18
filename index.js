@@ -3,7 +3,7 @@ const resultElement = document.getElementById("result");
 resultElement.textContent = "Эсептөөнү баштадык";
 
 let count = 0;
-
+button.disabled = true;
 const targetInput = document.getElementById("targetInput");
 
 const button = document.getElementById("changeBtn");
@@ -13,6 +13,7 @@ button.addEventListener("click", function() {
     resultElement.style.color = "black";
     if (targetInput.value === "") {
         resultElement.textContent = "Адегенде максаттуу санды жазыңыз";;
+        button.disabled = true;
         return;
     }
     else {
@@ -33,4 +34,5 @@ rButton.addEventListener("click", function() {
     count = 0;
     resultElement.textContent = "Эсептөөнү кайра баштадык";
     resultElement.style.color = "red";
+    button.disabled = false;
 });
