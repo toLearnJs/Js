@@ -12,7 +12,8 @@ button.addEventListener("click", function() {
     
     resultElement.style.color = "black";
     if (targetInput.value === "") {
-        resultElement.textContent = "Адегенде максаттуу санды жазыңыз";
+        resultElement.textContent = "Адегенде максаттуу санды жазыңыз";;
+        return;
     }
     
     else if (count === Number(targetInput.value)) {
