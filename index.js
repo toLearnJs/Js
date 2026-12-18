@@ -17,10 +17,13 @@ button.addEventListener("click", function() {
         return;
     }
     else {
-        count++;
-        if (count === Number(targetInput.value)) {
+        if (button.disabled === false) {
+            count++;
+        }
+        else if (count === Number(targetInput.value)) {
             resultElement.style.color = "green";
             resultElement.textContent = "Жеңиш! " + count + ".";
+            button.disabled = true;
         }
         else {
             resultElement.textContent = count;
